@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/em1042/fvm/versions/3.35.1/packages/flutter_tools/gradle/src/main/scripts/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/em1042/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/em1042/PersonalProjects/company_flow/android/app/.cxx/debug/4t5h6268/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/em1042/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/em1042/PersonalProjects/company_flow/android/app/.cxx/debug/4t5h6268/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/em1042/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/em1042/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}
